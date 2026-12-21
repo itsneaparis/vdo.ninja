@@ -68,7 +68,7 @@
 	
 	/* Original colors */
 	--background-color: #141926;
-	--dark-background-color: #02050c;
+	--dark-background-color: #233233;
 	--container-color: #373737;
 	--button-color: #2A2A2A;
 	--blue-accent: #4a4c63;
@@ -2240,7 +2240,7 @@ body {
 	padding: 0 0px;
 	height: 100%;
 	width: 100%;
-	background-color: var(--background-color);
+	background-color:#b3dac2;
 	font-family: Helvetica, Arial, sans-serif;
 	border: 0;
 	margin: 0;
